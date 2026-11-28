@@ -1,0 +1,51 @@
+# Credentials
+.env
+secrets.env
+*.env
+.env.bak*
+
+# Python Caches & Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv*/
+venv*/
+ENV/
+build/
+dist/
+*.egg-info/
+
+# Local logs
+logs/
+.DS_Store
+.pytest_cache/
+.superpowers/
+
+# 封面渠道额度状态（运行时生成）
+.ordo/cover_provider_state.json
+.ordo/cover_provider_state.json.lock
+
+# Local generated article/debug outputs
+debug-homepage.png
+draft_article.md
+final_article.md
+.worktrees/
+.workbuddy/
+outputs/
+tools/*.bak-*
+*.bak-20*
+archive/outputs-20260814/
+shared/.ordo
+
+# 私有词表与清洗覆盖表（真实内容不入库）
+prompts/shared/compliance_terms.private.md
+shared/compliance_overrides.py
+.coverage
+htmlcov/
+
+# Local operational state and source material
+.ordo/
+.hypothesis/
+*.pdf
+/资料库/*
+!/资料库/观点.example.md

@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ordo-scribe"
+version = "3.0.0"
+description = "Daily articles grounded in the local Wendao knowledge source and verified current stories."
+readme = "README.md"
+license = {file = "LICENSE"}
+requires-python = ">=3.10"
+dependencies = [
+  "openai>=1.0.0",
+  "Pillow>=10.0.0",
+  "python-dotenv>=1.0.0",
+  "markdown==3.5.2",
+  "beautifulsoup4==4.12.3",
+  "requests>=2.31.0",
+  "pypdf>=6,<7",
+]
+
+[project.optional-dependencies]
+test = [
+  "pytest>=8.0.0",
+  "hypothesis>=6.100",
+  "pytest-cov>=5.0",
+]
+
+[tool.setuptools.packages.find]
+include = ["ordo_scribe*", "shared*"]
+
+[tool.pytest.ini_options]
+testpaths = [
+  "tests",
+]
+# 覆盖率门禁随测试常开：见 docs/testing_strategy.md 第 6 节
+addopts = "--cov=shared --cov=ordo_scribe --cov-report=term-missing:skip-covered"
+# 长测先给堆栈定位，不自动杀进程或重跑外部服务。
+faulthandler_timeout = 45
+
+[tool.coverage.run]
+source = ["shared", "ordo_scribe"]
+
+[tool.coverage.report]
+# 门禁：低于 80 直接失败（CI 与本地同口径）
+fail_under = 80
+show_missing = true
+precision = 2
