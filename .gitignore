@@ -46,6 +46,5 @@ htmlcov/
 # Local operational state and source material
 .ordo/
 .hypothesis/
-*.pdf
 /资料库/*
 !/资料库/观点.example.md

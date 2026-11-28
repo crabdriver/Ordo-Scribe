@@ -1,7 +1,0 @@
-从部署的 Ordo Scribe 仓库根目录执行，先阅读 docs/medium-translation.md。
-
-运行 python tools/run_medium_translation.py --scan 检查队列。
-如需制作，运行 python tools/run_medium_translation.py --limit 2 并等待完成。
-只使用有权翻译的资料。已有中文稿须显式授权和核对后才可接管。
-报告制作、跳过、待审核和失败数量，并核对交接清单。
-平台投递单独配置。只交接已封存且摘要匹配的包，不使用默认账号。

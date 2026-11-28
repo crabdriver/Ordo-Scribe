@@ -30,7 +30,6 @@ def test_skill_keeps_only_routing_and_boundaries():
         "选题矩阵",
         "TOP 15",
         "金句密度",
-        "修改建议翻译清单",
         "旧热点脚本",
         "2538x1080",
     )
